@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="15569e7a-52c9-40c0-b880-21fb57589c9c">
+  <producedTypes>
+    <selectionType typeId="dc276b5d-1581-4f72-9ec8-c1b6bff1e16e" valueTypeId="fa3dc244-adf0-4d9b-a385-ef59c1fb7842"/>
+    <listType typeId="a3daef26-ecd9-4654-b201-c3e25a673c27" valueTypeId="2e763e4f-51c0-47e2-a433-89ef976c0eee"/>
+    <managerType typeId="9001f590-4ee3-42c3-875e-9e18b7546df7" valueTypeId="5166d665-9b25-4816-ad43-cc440b53fb98"/>
+    <recordSetType typeId="e8342cdf-c84a-465c-98c0-1cebe805f8db" valueTypeId="2dcade01-9be4-4e66-bb2b-fb0e841ffe8c"/>
+    <recordKeyType typeId="b1718013-ca68-4004-93f1-5fdeb8029348" valueTypeId="a52fb11e-0c11-44e7-8ad7-aae84bfc4fe0"/>
+    <recordType typeId="58a0b67c-de12-4921-9b17-974cc3c65644" valueTypeId="dbcb9515-0d8c-437f-a629-3cf6af376d96"/>
+    <recordManagerType typeId="0b0d010a-7fdc-419f-9a6f-f1b1112633a8" valueTypeId="96110a36-4b34-4b3a-9a82-97d8e2177368"/>
+  </producedTypes>
+  <name>Цены</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цены</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Цена</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Цены на номенклатуру</value>
+  </listPresentation>
+  <resources uuid="d6aee1cd-e19b-4580-9a80-d9f24a569366">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="61561bf5-4671-4d51-82ed-f4cf916b4192">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

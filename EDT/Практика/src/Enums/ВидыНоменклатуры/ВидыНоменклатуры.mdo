@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03da66b9-5ce9-4003-91c0-28ca49d6a764">
+  <producedTypes>
+    <refType typeId="6dad6973-00d1-42b7-8d80-144c1192c855" valueTypeId="51d8b1b1-b3cb-45e0-86df-33b7966b42fd"/>
+    <listType typeId="c7244d25-c81d-4b92-899d-807aedc0b40b" valueTypeId="d997c663-8f41-4b2a-a435-e1fdac1318c0"/>
+    <managerType typeId="6ebd2808-a831-41cf-b679-fe84c010cedd" valueTypeId="7c5f3753-e49d-45aa-8edd-99dd17f8db16"/>
+  </producedTypes>
+  <name>ВидыНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды номенклатуры</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="a89f98c7-a7a7-4699-97ce-02fd63ea3503">
+    <name>Материал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материал</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7f5a1dcb-2b36-4b5f-a90d-57f0fc4f1350">
+    <name>Услуга</name>
+    <synonym>
+      <key>ru</key>
+      <value>Услуга</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
