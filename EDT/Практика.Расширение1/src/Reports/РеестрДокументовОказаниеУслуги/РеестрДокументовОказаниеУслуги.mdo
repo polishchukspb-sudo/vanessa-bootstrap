@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f66486f3-a880-41fe-bf71-5977ba20d740">
+  <producedTypes>
+    <objectType typeId="2bcffc17-67e9-438a-baca-69515092ed6f" valueTypeId="922d706d-6bd0-4482-88bc-e2c328aa1582"/>
+    <managerType typeId="41043d21-abd6-4e83-ad3e-9e06facde27b" valueTypeId="37f777eb-1d7d-4ca4-af33-aaf88176f450"/>
+  </producedTypes>
+  <name>РеестрДокументовОказаниеУслуги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реестр документов оказание услуги</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.РеестрДокументовОказаниеУслуги.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Список оказанных услуг</value>
+  </extendedPresentation>
+  <templates uuid="bd9519cc-5a0e-4000-a127-8d1cfaf0206a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

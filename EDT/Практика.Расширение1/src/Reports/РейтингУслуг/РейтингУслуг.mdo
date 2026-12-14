@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6448450b-e305-4ea6-8b38-239953a94f0f">
+  <producedTypes>
+    <objectType typeId="0bbb1894-ce9a-4609-a1c9-4f2b782dbba8" valueTypeId="c3fbf17d-11d8-4db5-9d13-50f07a4b52ab"/>
+    <managerType typeId="32e4e5a9-5baf-4bff-a5f9-1cba3a9a21d0" valueTypeId="75bfc05c-b469-47f7-b66c-83850db0e237"/>
+  </producedTypes>
+  <name>РейтингУслуг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рейтинг услуг</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.РейтингУслуг.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="1c582fb5-c0c0-475b-be33-fdae909292fc">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

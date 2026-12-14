@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fd7d0089-139e-4fef-a7bc-5edf49976d5f">
+  <producedTypes>
+    <selectionType typeId="17d7b92b-98c7-4bbd-a501-aeb1190ae4ef" valueTypeId="1c02621a-c441-408c-9f22-222bacd1a708"/>
+    <listType typeId="5af78e5f-ac65-46e4-88e2-c3baa5251748" valueTypeId="22f04586-7595-4f6e-8df2-8ba9d72af444"/>
+    <managerType typeId="16c0023b-4fdd-4478-8c32-1e86c2981afe" valueTypeId="55213363-0d3e-48d3-b042-b2c35b1e85be"/>
+    <recordSetType typeId="d033eee3-8f31-4f24-88dd-484b29f20541" valueTypeId="18a05466-1049-4554-bd56-98891c9460a4"/>
+    <recordKeyType typeId="8c1b063b-b900-4982-9527-af76467729e8" valueTypeId="d96e9194-38cb-483e-8515-7e781b37c3ed"/>
+    <recordType typeId="bf2345b2-09d2-44d7-81ef-45c1e7b00f1d" valueTypeId="e63906a7-8d3a-42b7-8677-22116d5787a5"/>
+  </producedTypes>
+  <name>СтоимостьМатериалов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Стоимость материалов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Движения по регистру Стоимость материалов</value>
+  </extendedListPresentation>
+  <resources uuid="286dafe6-5c85-406a-b495-bd689a6b2cc3">
+    <name>Стоимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="1c4d6398-1040-4fa3-b97f-dc0f80b62d7b">
+    <name>Материал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материал</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
